@@ -82,6 +82,14 @@
       { href: R + 'mcp-setup.html#gemini', label: 'Gemini' },
     ]) +
     '</div>' +
+    '<div class="nav-head">Davinci</div>' +
+    '<div class="nav-tree">' +
+    group(R + 'davinci-setup.html', 'Setup', file === 'davinci-setup.html', true) +
+    items([
+      { href: R + 'davinci-setup.html#windows', label: 'Windows' },
+      { href: R + 'davinci-setup.html#mac', label: 'Mac' },
+    ]) +
+    '</div>' +
     '</nav>' +
     '<div class="foot">(주)강남대성수능연구소<br>kdsnrai@gmail.com</div>';
 

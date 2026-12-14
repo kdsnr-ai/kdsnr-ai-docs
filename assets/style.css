@@ -1120,6 +1120,24 @@ pre:hover .copy-btn, .sig:hover .copy-btn { opacity: 1; }
   border-color: var(--accent);
   color: var(--accent);
 }
+.setup-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0 14px;
+}
+.setup-chips .download-link {
+  gap: 9px;
+  min-height: 48px;
+  padding: 6px 22px;
+  border-radius: 999px;
+  font-size: 16px;
+}
+.setup-chips .download-link small {
+  color: var(--text-faint);
+  font-size: 13px;
+  font-weight: 500;
+}
 .setup-config th:nth-child(-n+2),
 .setup-config td:nth-child(-n+2) { white-space: nowrap; }
 .setup-info {
