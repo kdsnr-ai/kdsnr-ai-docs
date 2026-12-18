@@ -1002,6 +1002,12 @@ pre:hover .copy-btn, .sig:hover .copy-btn { opacity: 1; }
 .setup-gallery.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .setup-gallery.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .setup-gallery.fit { grid-template-columns: var(--cols, repeat(2, minmax(0, 1fr))); }
+.setup-gallery.even img { aspect-ratio: var(--ratio); object-fit: contain; }
+.setup-tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin: 22px 0 18px; }
+.setup-tabs button { appearance: none; background: none; border: 0; border-bottom: 2px solid transparent; color: var(--text-sub); cursor: pointer; font: inherit; font-size: 14.5px; font-weight: 600; margin-bottom: -1px; padding: 9px 14px 11px; }
+.setup-tabs button.active { color: var(--accent); border-bottom-color: var(--accent); }
+.setup-panel { display: none; }
+.setup-panel.active { display: block; }
 .setup-gallery figure,
 .setup-figure { margin: 0; min-width: 0; }
 .setup-gallery figure {
