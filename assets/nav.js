@@ -12,7 +12,7 @@
   }
   function items(list) {
     return '<ul>' + list.map(function (it) {
-      return '<li' + (it.sub ? ' class="sub"' : '') + '><a href="' + it.href + '">' + it.label + '</a></li>';
+      return '<li' + (it.sub ? ' class="sub"' : '') + '><a' + (it.on ? ' class="active"' : '') + ' href="' + it.href + '">' + it.label + '</a></li>';
     }).join('') + '</ul>';
   }
 
@@ -73,21 +73,21 @@
       { href: X + 'gemini', label: 'Google Gemini', sub: true },
     ]) +
     '</div>' +
-    '<div class="nav-head">MCP</div>' +
+    '<div class="nav-head">서비스</div>' +
     '<div class="nav-tree">' +
-    group(R + 'mcp-setup.html', 'Setup', /^mcp-/.test(file), true) +
+    group(R + 'mcp-setup.html', 'MCP', /^mcp-/.test(file), true) +
     items([
-      { href: R + 'mcp-setup.html#chatgpt', label: 'ChatGPT' },
-      { href: R + 'mcp-setup.html#claude', label: 'Claude' },
-      { href: R + 'mcp-setup.html#gemini', label: 'Gemini' },
+      { href: R + 'mcp-setup.html', label: '설치' },
+      { href: R + 'mcp-setup.html#chatgpt', label: 'ChatGPT', sub: true },
+      { href: R + 'mcp-setup.html#claude', label: 'Claude', sub: true },
+      { href: R + 'mcp-setup.html#gemini', label: 'Gemini', sub: true },
     ]) +
-    '</div>' +
-    '<div class="nav-head">Davinci</div>' +
-    '<div class="nav-tree">' +
-    group(R + 'davinci-setup.html', 'Setup', file === 'davinci-setup.html', true) +
+    group(R + 'davinci.html', 'Davinci', /^davinci/.test(file), true) +
     items([
-      { href: R + 'davinci-setup.html#windows', label: 'Windows' },
-      { href: R + 'davinci-setup.html#mac', label: 'Mac' },
+      { href: R + 'davinci.html', label: '소개', on: file === 'davinci.html' },
+      { href: R + 'davinci-setup.html', label: '설치' },
+      { href: R + 'davinci-setup.html#windows', label: 'Windows', sub: true },
+      { href: R + 'davinci-setup.html#mac', label: 'Mac', sub: true },
     ]) +
     '</div>' +
     '</nav>' +
